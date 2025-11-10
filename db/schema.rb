@@ -12,8 +12,9 @@
 
 ActiveRecord::Schema[7.0].define(version: 2025_11_09_232912) do
   create_table "telephones", force: :cascade do |t|
+    t.integer "friend_id", null: false
     t.string "name", null: false
-    t.string "number", null: false
+    t.string "number"
     t.boolean "mobile", default: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
