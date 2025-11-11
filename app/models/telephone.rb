@@ -1,2 +1,0 @@
-class Telephone < ApplicationRecord
-end

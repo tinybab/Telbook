@@ -1,14 +1,13 @@
-class TelephonesController < ApplicationController
+class FriendsController < ApplicationController
     def index
-        @telephones = Telephone.order("id")
+        @friends = Friend.order("friend_id")
     end
 
     def show
-
+        
     end
 
     def new
-
     end
 
     def create

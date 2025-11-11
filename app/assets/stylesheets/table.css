@@ -1,0 +1,8 @@
+table.list,table.attr {
+    font-size: 90%;
+    width: 100%;
+}
+
+table.list td,table.attr td {
+    padding: 4px;
+}

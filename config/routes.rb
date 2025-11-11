@@ -1,5 +1,5 @@
 Rails.application.routes.draw do
-  root "telephones#index"
+  root "friends#index"
 
-  resources :telephones
+  resources :friends
 end
