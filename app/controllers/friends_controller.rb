@@ -1,11 +1,8 @@
 class FriendsController < ApplicationController
     def index
-        @friends = Friend.order("friend_id")
+        @friends = Friend.order("id")
     end
 
-    def show
-        
-    end
 
     #新規作成フォーム
     def new
@@ -14,6 +11,7 @@ class FriendsController < ApplicationController
 
     def create
         @friend = Friend.new(params[:friend])
+        @friend_id = Friend.count+1
         if @friend.save
             redirect_to :friends, notice: "友達を登録しました。"
         else

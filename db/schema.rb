@@ -12,7 +12,6 @@
 
 ActiveRecord::Schema[7.0].define(version: 2025_11_11_045322) do
   create_table "friends", force: :cascade do |t|
-    t.integer "friend_id", null: false
     t.string "name", null: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
