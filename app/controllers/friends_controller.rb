@@ -4,18 +4,18 @@ class FriendsController < ApplicationController
     end
 
     def show
-        
+
     end
 
     def new
+        @friend = Friend.new()
     end
 
     def create
-        
     end
 
     def edit
-
+        @friend = Friend.find(params[:id])
     end
 
     def destroy
