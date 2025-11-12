@@ -1,0 +1,23 @@
+<% @page_title = @friend.name + "さんの電話番号" %>
+
+<h1><%= @friend.name %></h1>
+
+<% if @telephones.present? %>
+    <ul>
+        <% @telephones.each do |telephone| %>
+            <li>
+                <%= telephone.number %>
+                <%= link_to "delete" , [@friend, telephone],
+                method: :delete,
+                data: { confirm: "この電話番号を削除しますか？" } %>
+            </li>
+        <% end %>
+    </ul>
+<% else %>
+    <p>電話番号がありません。</p>
+<% end %>
+
+<%= form_for [@friend, @telephone] do |form| %>
+    <%= render "form", form:form %>
+    <div><%= form.submit %></div>
+<% end %>

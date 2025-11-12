@@ -1,0 +1,9 @@
+<%= render "shared/errors", obj: @telephone %>
+<table>
+    <tr>
+        <td>
+            <%= form.text_field :number, size: 25 %>
+            <%= form.check_box :mobile %>
+        </td>
+    </tr>
+</table>
