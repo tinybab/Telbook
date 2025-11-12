@@ -3,10 +3,13 @@
 <h1><%= @friend.name %></h1>
 
 <% if @telephones.present? %>
-    <ul>
+    <ul class="telephone-list">
         <% @telephones.each do |telephone| %>
             <li>
                 <%= telephone.number %>
+                <% if telephone.mobile==true %>
+                    <span>○</span>
+                <% end %>
                 <%= link_to "delete" , [@friend, telephone],
                 method: :delete,
                 data: { confirm: "この電話番号を削除しますか？" } %>
@@ -21,3 +24,5 @@
     <%= render "form", form:form %>
     <div><%= form.submit %></div>
 <% end %>
+
+<%= link_to "<<Top", root_path %>
