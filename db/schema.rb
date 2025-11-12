@@ -10,11 +10,20 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[7.0].define(version: 2025_11_11_045322) do
+ActiveRecord::Schema[7.0].define(version: 2025_11_12_145854) do
   create_table "friends", force: :cascade do |t|
     t.string "name", null: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+  end
+
+  create_table "telephones", force: :cascade do |t|
+    t.integer "friend_id", null: false
+    t.string "number"
+    t.boolean "mobile", default: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["friend_id"], name: "index_telephones_on_friend_id"
   end
 
 end
