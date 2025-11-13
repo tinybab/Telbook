@@ -8,7 +8,7 @@
             <li>
                 <%= telephone.number %>
                 <% if telephone.mobile==true %>
-                    <span>○</span>
+                    <span>○携帯○</span>
                 <% end %>
                 <%= link_to "delete" , [@friend, telephone],
                 method: :delete,

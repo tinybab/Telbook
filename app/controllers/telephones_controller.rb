@@ -11,6 +11,7 @@ class TelephonesController < ApplicationController
     if @telephone.save
       redirect_to [@friend, :telephones], notice: "電話番号を登録しました。"
     else
+      @telephones = @friend.telephones.where.not(id: nil)
       render "index"
     end
   end
